@@ -1,0 +1,31 @@
+The current build of develop branch is running [here](https://capstone-dev.netlify.com). The current commit history is [here](https://github.com/joshua-scott/capstone/commits/develop).
+
+## Next tasks
+
+- **Task**: Make a list of products display reliably after selecting a subcategory (current issues are: language changing doesn't really work here, as subcategories don't know their own translations... also there aren't many products there yet so it's hard to test)
+  - **People**: `Josh` to develop it, `Satumaarit` and `Lauri` to add products etc to Prismic
+
+- **Task**: Style ProductListView and ProductSimple components. They're the ones that (should) show after clicking a subcategory. Btw, you can also check out the Netlify forms link near the bottom of this post. You could put that into the ProductDetail too.
+  - **People**: `Mala` and `Lmita`
+
+- **Task**: R & D page needs styling, and to get its data from Prismic (both languages)
+  - **People**: `Ilja`
+
+- **Task**: About page also needs styling, and to get its data from Prismic (both languages)
+  - **People**: `Robin Jacobs`
+
+- **Task**: Finish styling categories and subcategories views. I think the colour is cool but a bit 'too much' for the site. Also, should the subcategories only show on click? I think they might look better if they're already displayed on page load.
+  - **People**: `Khoi` and `Brian`? Or another task from `other tasks` section
+
+- **Task**: Cat/subcat icons and styling. Once that's done, perhaps you could ask Satumaarit about moving some of the Excel data into prismic?
+  - **People**: Xuan Lan Nguyen
+
+## Other tasks to be completed (help wanted!):
+
+- Go through the [Frontend checklist](https://github.com/thedaviddias/Front-End-Checklist) and fix some of the stuff we're missing (i.e. most things). Some of it isn't very important, but some of it really is...
+- Much of the metadata stuff above is probably best done using this [Vue plugin](https://github.com/declandewet/vue-meta)
+- Google analytics
+- Forms so customers can enquire about products (and potentially get website feedback too?).
+  - This can be easily achieved using [Netlify Forms](https://www.netlify.com/docs/form-handling/), which just got out of Beta today! (20.3)
+- *[Add other tasks you can think of here!]*
+- **People** = Anyone can feel free to take one on, just let everyone know so we don't have clashes. If not, I'll chip away at them when I can (a lot of this will probably wait until after site launch, since they're not as visible)
