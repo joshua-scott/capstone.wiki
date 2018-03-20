@@ -1,3 +1,5 @@
+# Capstone Wiki
+
 The current build of develop branch is running [here](https://capstone-dev.netlify.com). The current commit history is [here](https://github.com/joshua-scott/capstone/commits/develop).
 
 ## Next tasks
@@ -18,9 +20,9 @@ The current build of develop branch is running [here](https://capstone-dev.netli
   - **People**: `Khoi` and `Brian`? Or another task from `other tasks` section
 
 - **Task**: Cat/subcat icons and styling. Once that's done, perhaps you could ask Satumaarit about moving some of the Excel data into prismic?
-  - **People**: Xuan Lan Nguyen
+  - **People**: `Xuan Lan Nguyen`
 
-## Other tasks to be completed (help wanted!):
+## Other tasks to be completed (help wanted!)
 
 - Go through the [Frontend checklist](https://github.com/thedaviddias/Front-End-Checklist) and fix some of the stuff we're missing (i.e. most things). Some of it isn't very important, but some of it really is...
 - Much of the metadata stuff above is probably best done using this [Vue plugin](https://github.com/declandewet/vue-meta)
